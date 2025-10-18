@@ -1,0 +1,5 @@
+{
+  "name": "TaaPhoto",
+  "description": "An intuitive web application that uses Google's Gemini (Nano Banana) model to edit images based on user-provided text prompts. Upload an image, describe your desired changes, and let the AI generate a new version.",
+  "requestFramePermissions": []
+}
